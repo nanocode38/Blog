@@ -1,0 +1,24 @@
+# TRAE uploads
+.uploads/
+
+# Old dist directory (no longer used)
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
